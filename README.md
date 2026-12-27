@@ -3,7 +3,7 @@
 An end-to-end data warehouse built on the Brazilian E-Commerce public dataset by Olist: CSV files are loaded with SSIS, cleaned and modelled in SQL Server, and reported in Power BI.
 
 ## Source data
-![Source ERD](images/source_erd.png)
+![Source ERD](images/Source ERD.png)
 
 ## Architecture
 
