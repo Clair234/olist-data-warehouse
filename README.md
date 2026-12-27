@@ -77,8 +77,7 @@ SQL Server 2022, SSMS, Visual Studio with SSIS Projects, Power BI Desktop (DAX).
 SQL/        Database scripts and stored procedures
 SSIS/       Olist_DWH_ETL solution
 PowerBI/    Dashboard (.pbix and .pdf)
-Diagrams/   ERD, star schema, architecture
-images/     Dashboard screenshots
+images/     Dashboard screenshots,ERD,Control Flow
 ```
 
 ## How to run
