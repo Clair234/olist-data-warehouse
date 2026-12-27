@@ -1,0 +1,4 @@
+BACKUP DATABASE Staging_DB TO DISK = 'Staging_DB.bak' WITH INIT;
+BACKUP DATABASE DWH_DB TO DISK = 'DWH_DB.bak' WITH INIT;
+
+SELECT SERVERPROPERTY('InstanceDefaultBackupPath') AS backup_path;
