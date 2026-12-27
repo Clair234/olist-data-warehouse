@@ -50,6 +50,7 @@ erDiagram
 
 The pipeline is a full reload, so it can be run again without duplicating rows.
 
+![SSIS Control Flow](images/ssis_control_flow.png)
 ## Dashboard
 
 Pages: Home, Overview, Customers, Delivery, Payments.
